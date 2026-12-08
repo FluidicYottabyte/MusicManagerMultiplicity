@@ -11,9 +11,7 @@ export function NavBar({ username, isAdmin }: { username: string; isAdmin: boole
         <Link href="/albums">Albums</Link>
         <Link href="/playlists">Playlists</Link>
         <Link href="/upload">Upload</Link>
-        <button type="button" className="win-button small disabled" disabled title="Not implemented">
-          Connect to Soulseek
-        </button>
+        <Link href="/soulseek">Soulseek</Link>
         {isAdmin && <Link href="/admin/users">Admin: Users</Link>}
         {isAdmin && <Link href="/admin/artists">Admin: Artists</Link>}
         <Link href="/settings">Settings</Link>

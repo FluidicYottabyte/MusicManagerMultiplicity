@@ -10,10 +10,10 @@ If you are using or considering installing Music Manager, it's **highly encourag
 * Songs can now be easily imported and edited
 * Can be launched from simple executable, no install necessary!
 * Now with Discord rich presence!
+* SoulSeek connectivity (search and queue downloads via slskd)
 
 ### Coming soon:
 
-* SoulSeek connectivity
 * UI customization
 * Library view
 * Save button (as opposed to autosave)

@@ -32,11 +32,13 @@ export const config = {
     "/albums/:path*",
     "/playlists/:path*",
     "/admin/:path*",
+    "/soulseek/:path*",
     "/api/stream/:path*",
     "/api/covers/:path*",
     "/api/playlist-covers/:path*",
     "/api/artist-photos/:path*",
     "/api/album-covers/:path*",
     "/api/upload/:path*",
+    "/api/soulseek/:path*",
   ],
 };
